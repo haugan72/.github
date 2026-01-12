@@ -1,0 +1,32 @@
+name: Bug report
+description: Report a bug or regression
+labels: [bug]
+assignees: []
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What's wrong? What did you expect?
+      placeholder: Clear and concise description of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: Provide steps to reproduce the issue.
+      placeholder: 1) ... 2) ... 3) ...
+      render: bash
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, Node version, package manager, relevant tooling versions.
+      placeholder: macOS 14.x, Node 20.x, npm 10.x
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste relevant logs or error messages.
+      render: shell
